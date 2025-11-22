@@ -1,0 +1,8 @@
+/* estilo base */
+:root {
+  --bg: #0f1720;
+  --card: rgba(255,255,255,0.03);
+  --accent: #b8e994;
+  --text: #eaf0e6;
+}
+html,body { height:100%; margin:0; background:var(--bg); color:var(--text); font-family: "Segoe UI", Roboto, sans-serif; }
